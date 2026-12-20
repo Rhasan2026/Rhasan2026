@@ -78,7 +78,7 @@
   <tr>
     <td width="60%" valign="top">
 
-**Senior Full Stack Developer:** Next.js, TypeScript, Supabase, Prisma. I build production-grade web apps from secure databases to polished UIs, with hands-on AI/LLM integration through RAG and pgvector. I work remote, WFH, and freelance, and I'm open to remote full-stack and AI/LLM roles in 2027.
+**Senior Full Stack Developer** Next.js, TypeScript, Supabase, Prisma. I build production-grade web apps from secure databases to polished UIs, with hands-on AI/LLM integration through RAG and pgvector. I work remote, WFH, and freelance, and I'm open to remote full-stack and AI/LLM roles in 2027.
 
 - BSc in Computer Science and Engineering, United International University, enrolled 2027
 - Focus: Next.js 15, TypeScript, Node.js, FastAPI, PostgreSQL, Docker, CI/CD
@@ -101,6 +101,55 @@
 
 <br/>
 
+## What I Build
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/Web%20Apps-Next.js%2015-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" width="100%" />
+      <br/><br/>
+      Server-side rendered, App Router, production-grade full-stack applications on Vercel.
+    </td>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/API%20Layer-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" width="100%" />
+      <br/><br/>
+      High-performance Python APIs, secure endpoints, and database-driven services.
+    </td>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/Data-PostgreSQL%20%2B%20Prisma-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" width="100%" />
+      <br/><br/>
+      Relational data modeling, type-safe queries, pgvector for AI vector search.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/AI-LLM-RAG%20%2B%20pgvector-FF00AA?style=for-the-badge" width="100%" />
+      <br/><br/>
+      Local LLM proxies, RAG pipelines, memory, and model gateways with 26+ providers.
+    </td>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/DevOps-Docker%20%2B%20CI%2FCD-2496ED?style=for-the-badge&logo=docker&logoColor=white" width="100%" />
+      <br/><br/>
+      Containerized deployment, automated pipelines, and self-managed Linux hosting.
+    </td>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/Desktop-PySide6-00FFAA?style=for-the-badge" width="100%" />
+      <br/><br/>
+      Cross-platform desktop applications with Python and Qt.
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<br/>
+
+---
+
+<br/>
+
 ## Stack
 
 <div align="center">
@@ -116,6 +165,11 @@
 ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-00FFAA?style=for-the-badge&logo=githubactions&logoColor=white)
+
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 </div>
 
@@ -163,11 +217,31 @@
 
 ## Featured Projects
 
-| | | |
-|:---:|:---:|:---:|
-| **OllamoMUI** | **Full Stack Developer Portfolio** | **GradBridge** |
-| Local LLM proxy for 26 free models with RAG, memory, and a dashboard | Next.js, React, TypeScript, PostgreSQL, Prisma, Vercel | Multi-user AI agent workspace with RAG chat and diff-approved file editing |
-| [![Live](https://img.shields.io/badge/Live-Site-00FFAA?style=flat-square)](https://ollamomui.vercel.app/) | [![Live](https://img.shields.io/badge/Live-Site-00FFAA?style=flat-square)](https://rhasan-dev-bd-com.vercel.app/) | [![Live](https://img.shields.io/badge/Live-Site-00FFAA?style=flat-square)](https://grad-bridge-beta.vercel.app/) |
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/OllamoMUI-Local%20LLM%20Proxy-00FFAA?style=for-the-badge" width="100%" />
+      <br/><br/>
+      Local LLM proxy for 26 free models with RAG, memory, and a dashboard.
+      <br/><br/>
+      [![Live](https://img.shields.io/badge/Live-Site-00FFAA?style=flat-square)](https://ollamomui.vercel.app/)
+    </td>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/Portfolio-Full%20Stack-00FFAA?style=for-the-badge" width="100%" />
+      <br/><br/>
+      Next.js, React, TypeScript, PostgreSQL, Prisma, Vercel developer portfolio.
+      <br/><br/>
+      [![Live](https://img.shields.io/badge/Live-Site-00FFAA?style=flat-square)](https://rhasan-dev-bd-com.vercel.app/)
+    </td>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/GradBridge-AI%20Agent%20Workspace-00FFAA?style=for-the-badge" width="100%" />
+      <br/><br/>
+      Multi-user AI agent workspace with RAG chat and diff-approved file editing.
+      <br/><br/>
+      [![Live](https://img.shields.io/badge/Live-Site-00FFAA?style=flat-square)](https://grad-bridge-beta.vercel.app/)
+    </td>
+  </tr>
+</table>
 
 <div align="center">
 
@@ -183,11 +257,32 @@
 
 ## Languages
 
-| Language | Reading | Writing | Speaking |
-|:---:|:---:|:---:|:---:|
-| English | High | High | Medium |
-| Bengali | High | High | High |
-| Hindi | Low | Low | High |
+<table>
+  <tr>
+    <td align="center">Language</td>
+    <td align="center">Reading</td>
+    <td align="center">Writing</td>
+    <td align="center">Speaking</td>
+  </tr>
+  <tr>
+    <td align="center">English</td>
+    <td align="center">High</td>
+    <td align="center">High</td>
+    <td align="center">Medium</td>
+  </tr>
+  <tr>
+    <td align="center">Bengali</td>
+    <td align="center">High</td>
+    <td align="center">High</td>
+    <td align="center">High</td>
+  </tr>
+  <tr>
+    <td align="center">Hindi</td>
+    <td align="center">Low</td>
+    <td align="center">Low</td>
+    <td align="center">High</td>
+  </tr>
+</table>
 
 <br/>
 
