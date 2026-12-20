@@ -24,13 +24,13 @@
   <circle cx="22" cy="17" r="6" fill="#FF5F56"/>
   <circle cx="44" cy="17" r="6" fill="#FFBD2E"/>
   <circle cx="66" cy="17" r="6" fill="#27C93F"/>
-  <text x="450" y="22" font-family="monospace" font-size="13" fill="#8b949e" text-anchor="middle">zsh — rakhan@github — ~/profile</text>
+  <text x="450" y="22" font-family="monospace" font-size="13" fill="#8b949e" text-anchor="middle">zsh · rhasan@dev · ~/profile</text>
 
   <!-- Boot / prompt lines -->
   <g font-family="'Fira Code','JetBrains Mono',monospace" font-size="15">
     <text x="28" y="68" fill="#7EE787">$<tspan fill="#8b949e"> whoami</tspan><tspan fill="#C9D1D9">
       <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="0.2s"/></tspan></text>
-    <text x="48" y="90" fill="#C9D1D9" opacity="0">Rakibul Hasan — Full-Stack Developer &amp; AI/LLM Specialist
+    <text x="48" y="90" fill="#C9D1D9" opacity="0">Rakibul Hasan · Rhasan@dev, Full-Stack Developer
       <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="0.5s"/></text>
 
     <text x="28" y="120" fill="#7EE787" opacity="0">$<tspan fill="#8b949e"> cat focus.txt</tspan>
@@ -45,7 +45,7 @@
 
     <text x="28" y="224" fill="#7EE787" opacity="0">$<tspan fill="#8b949e"> status</tspan>
       <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="2.3s"/></text>
-    <text x="48" y="246" fill="#C9D1D9" opacity="0">● <tspan fill="#00FFAA" font-weight="bold">OPEN TO WORK</tspan> — Remote 🌍 · Dhaka, BD
+    <text x="48" y="246" fill="#C9D1D9" opacity="0">● <tspan fill="#00FFAA" font-weight="bold">OPEN TO WORK</tspan>, remote roles in 2027, Dhaka BD
       <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="2.6s"/></text>
   </g>
 
