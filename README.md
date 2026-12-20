@@ -444,7 +444,10 @@ graph TB
 ### Contribution Snake
 
 <div align="center">
-  <img src="assets/snake.svg" alt="Contribution Snake" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
+    <img src="assets/snake.svg" alt="Contribution Snake" width="100%" />
+  </picture>
 </div>
 
 <br/>
