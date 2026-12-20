@@ -34,7 +34,7 @@
 
   <!-- Tagline quote -->
   <text x="450" y="82" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#00FFAA" text-anchor="middle" font-style="italic" opacity="0">
-    "Clean code + Relentless optimization + Robust DevOps = Flawless systems."
+    Clean code, relentless optimization, robust DevOps, flawless systems.
     <animate attributeName="opacity" values="0;1" dur="0.8s" fill="freeze" begin="0.4s"/>
   </text>
 
