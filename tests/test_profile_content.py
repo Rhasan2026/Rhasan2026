@@ -14,7 +14,7 @@ class TestProfileContent(unittest.TestCase):
             "https://rhasan-dev-bd-com.vercel.app/",
             "https://ollamomui.vercel.app/",
             "https://grad-bridge-beta.vercel.app/",
-            "https://github.com/rbkhan007",
+            "https://github.com/Rhasan2026",
             "<!-- STATS:START -->", "<!-- STATS:END -->",
         ]:
             self.assertIn(required, text, required)
@@ -23,9 +23,21 @@ class TestProfileContent(unittest.TestCase):
             "1.5 yrs", "—", "4213504162", "A13785782",
             "MD Helal Sarkar", "Mrs. Ruckshana Pervin", "14 Nov, 2000", "A+",
             "facebook.com", "@bscse.uiu.ac.bd", "JQWH+7F2",
-            "full-time or contract",
+            "full-time or contract", "rbkhan007",
         ]:
             self.assertNotIn(forbidden, text, forbidden)
+
+    def test_old_username_absent_from_all_tracked_files(self):
+        files = [
+            "README.md",
+            "assets/header.svg",
+            "assets/footer.svg",
+            ".github/workflows/update-readme.yml",
+            ".github/workflows/snake.yml",
+        ]
+        for name in files:
+            text = Path(name).read_text(encoding="utf-8")
+            self.assertNotIn("rbkhan007", text, name)
 
 
 if __name__ == "__main__":

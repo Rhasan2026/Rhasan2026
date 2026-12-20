@@ -122,7 +122,7 @@ I'm a Senior Full Stack Developer working with Next.js, TypeScript, Supabase, an
 
 <div align="center">
 
-[![GitHub Profile](https://img.shields.io/badge/GitHub-rbkhan007-181717?style=for-the-badge&logo=github)](https://github.com/rbkhan007)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-Rhasan2026-181717?style=for-the-badge&logo=github)](https://github.com/Rhasan2026)
 
 </div>
 
@@ -150,11 +150,11 @@ I'm a Senior Full Stack Developer working with Next.js, TypeScript, Supabase, an
 
 <!-- STATS:START -->
 <div align="center">
-  <img src="https://img.shields.io/github/followers/rbkhan007?style=for-the-badge&logo=github&label=Followers&color=00FFAA" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/rbkhan007?style=for-the-badge&logo=github&label=Total%20Stars&color=FFD700" alt="Stars" />
-  <img src="https://img.shields.io/github/commit-activity/t/rbkhan007?style=for-the-badge&logo=git&label=Commits%2FWeek&color=2088FF" alt="Commits/Week" />
-  <img src="https://img.shields.io/github/repo-size/rbkhan007/rbkhan007?style=for-the-badge&logo=github&label=Repo%20Size&color=FF00AA" alt="Repo Size" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rbkhan007&theme=dark&hide_border=true&background=0D1117&stroke=00FFAA&ring=00FFAA&fire=FF00AA&currStreakNum=00FFAA&sideNums=00FFAA&dates=8b949e" alt="Streak Stats" />
+  <img src="https://img.shields.io/github/followers/Rhasan2026?style=for-the-badge&logo=github&label=Followers&color=00FFAA" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/Rhasan2026?style=for-the-badge&logo=github&label=Total%20Stars&color=FFD700" alt="Stars" />
+  <img src="https://img.shields.io/github/commit-activity/t/Rhasan2026?style=for-the-badge&logo=git&label=Commits%2FWeek&color=2088FF" alt="Commits/Week" />
+  <img src="https://img.shields.io/github/repo-size/Rhasan2026/Rhasan2026?style=for-the-badge&logo=github&label=Repo%20Size&color=FF00AA" alt="Repo Size" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rhasan2026&theme=dark&hide_border=true&background=0D1117&stroke=00FFAA&ring=00FFAA&fire=FF00AA&currStreakNum=00FFAA&sideNums=00FFAA&dates=8b949e" alt="Streak Stats" />
   <img src="assets/top-languages.svg" alt="Top Languages" />
 </div>
 <!-- STATS:END -->
