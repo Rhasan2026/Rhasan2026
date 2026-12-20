@@ -1,30 +1,81 @@
-<!-- SEO: structured data and meta tags for recruiter and AI-crawler visibility -->
+<!-- ============================================================
+     SEO / STRUCTURED DATA
+     Machine-readable metadata for search engines and AI crawlers.
+     Keep the JSON-LD valid JSON; validate edits before committing.
+     ============================================================ -->
 <div>
+  <!-- General meta -->
   <meta name="description" content="Rakibul Hasan (Rhasan@dev) - Senior Full Stack Developer. Next.js, TypeScript, Supabase, Prisma, AI/LLM and RAG systems. Open to remote full-stack and AI/LLM roles in 2027." />
   <meta name="keywords" content="Rakibul Hasan, Rhasan@dev, Full Stack Developer, Next.js, TypeScript, Supabase, Prisma, PostgreSQL, FastAPI, AI, LLM, RAG, pgvector, remote developer, 2027, Open to Work" />
   <meta name="author" content="Rakibul Hasan" />
-  <meta name="robots" content="index, follow" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="Rhasan@dev" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Rakibul Hasan (Rhasan@dev) - Senior Full Stack Developer" />
+  <meta property="og:description" content="Full-stack developer open to remote roles in 2027. Next.js, TypeScript, Supabase, AI/LLM, RAG." />
+  <meta property="og:url" content="https://github.com/Rhasan2026" />
+  <meta property="og:image" content="https://github.com/Rhasan2026.png" />
+  <meta property="og:image:alt" content="Rakibul Hasan (Rhasan@dev), Senior Full Stack Developer" />
+
+  <!-- Twitter / X card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Rakibul Hasan (Rhasan@dev) - Senior Full Stack Developer" />
+  <meta name="twitter:description" content="Full-stack developer open to remote roles in 2027. Next.js, TypeScript, Supabase, AI/LLM, RAG." />
+  <meta name="twitter:image" content="https://github.com/Rhasan2026.png" />
+
   <link rel="canonical" href="https://github.com/Rhasan2026" />
 
+  <!-- JSON-LD: Person schema for rich results and AI answer engines -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": "https://github.com/Rhasan2026#person",
     "name": "Rakibul Hasan",
     "alternateName": "Rhasan@dev",
     "url": "https://github.com/Rhasan2026",
-    "image": "https://github.com/Rhasan2026.png",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://github.com/Rhasan2026.png",
+      "caption": "Rakibul Hasan (Rhasan@dev)"
+    },
+    "description": "Senior Full Stack Developer and AI builder specializing in Next.js, TypeScript, FastAPI, Supabase, Prisma, PostgreSQL with pgvector, RAG and AI/LLM systems. Open to remote full-stack and AI/LLM roles in 2027.",
     "jobTitle": "Senior Full Stack Developer",
     "worksFor": {
       "@type": "Organization",
       "name": "Independent",
-      "legalName": "Freelance"
+      "legalName": "Freelance",
+      "description": "Self-employed full-stack and AI developer"
     },
-    "knowsAbout": ["Next.js", "TypeScript", "Node.js", "FastAPI", "Supabase", "Prisma", "PostgreSQL", "pgvector", "React", "Docker", "CI/CD", "AI/LLM", "RAG", "Full Stack Development"],
+    "knowsAbout": [
+      "Next.js",
+      "TypeScript",
+      "React",
+      "Node.js",
+      "FastAPI",
+      "Supabase",
+      "Prisma",
+      "PostgreSQL",
+      "pgvector",
+      "Docker",
+      "CI/CD",
+      "AI/LLM",
+      "RAG",
+      "Full Stack Development"
+    ],
+    "knowsLanguage": [
+      "English",
+      "Bengali",
+      "Hindi"
+    ],
     "email": "rbkhan00009@gmail.com",
     "telephone": "+8801774471120",
-    "location": {
+    "homeLocation": {
       "@type": "Place",
+      "name": "Remote worldwide",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Remote",
@@ -39,12 +90,6 @@
     ]
   }
   </script>
-
-  <meta property="og:title" content="Rakibul Hasan (Rhasan@dev) - Senior Full Stack Developer" />
-  <meta property="og:description" content="Full-stack developer open to remote roles in 2027. Next.js, TypeScript, Supabase, AI/LLM, RAG." />
-  <meta property="og:type" content="profile" />
-  <meta property="og:url" content="https://github.com/Rhasan2026" />
-  <meta property="og:image" content="https://github.com/Rhasan2026.png" />
 </div>
 
 <div align="center">
