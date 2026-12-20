@@ -1,3 +1,52 @@
+<!-- SEO: structured data and meta tags for recruiter and AI-crawler visibility -->
+<div>
+  <meta name="description" content="Rakibul Hasan (Rhasan@dev) - Senior Full Stack Developer. Next.js, TypeScript, Supabase, Prisma, AI/LLM and RAG systems. Open to remote full-stack and AI/LLM roles in 2027." />
+  <meta name="keywords" content="Rakibul Hasan, Rhasan@dev, Full Stack Developer, Next.js, TypeScript, Supabase, Prisma, PostgreSQL, FastAPI, AI, LLM, RAG, pgvector, remote developer, 2027, Open to Work" />
+  <meta name="author" content="Rakibul Hasan" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://github.com/Rhasan2026" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Rakibul Hasan",
+    "alternateName": "Rhasan@dev",
+    "url": "https://github.com/Rhasan2026",
+    "image": "https://github.com/Rhasan2026.png",
+    "jobTitle": "Senior Full Stack Developer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Independent",
+      "legalName": "Freelance"
+    },
+    "knowsAbout": ["Next.js", "TypeScript", "Node.js", "FastAPI", "Supabase", "Prisma", "PostgreSQL", "pgvector", "React", "Docker", "CI/CD", "AI/LLM", "RAG", "Full Stack Development"],
+    "email": "rbkhan00009@gmail.com",
+    "telephone": "+8801774471120",
+    "location": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Remote",
+        "addressCountry": "Worldwide"
+      }
+    },
+    "sameAs": [
+      "https://github.com/Rhasan2026",
+      "https://www.linkedin.com/in/rakibul-hasan-khan-uiu/",
+      "https://twitter.com/Rakibulhas35269",
+      "https://rhasan-dev-bd-com.vercel.app/"
+    ]
+  }
+  </script>
+
+  <meta property="og:title" content="Rakibul Hasan (Rhasan@dev) - Senior Full Stack Developer" />
+  <meta property="og:description" content="Full-stack developer open to remote roles in 2027. Next.js, TypeScript, Supabase, AI/LLM, RAG." />
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://github.com/Rhasan2026" />
+  <meta property="og:image" content="https://github.com/Rhasan2026.png" />
+</div>
+
 <div align="center">
 
   <!-- TUI terminal hero -->
@@ -20,16 +69,16 @@
 ## Hi, I'm Rakibul Hasan (Rhasan@dev)
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00FFAA&background=0D1117&center=true&vCenter=true&width=640&lines=Rhasan%40dev+%7C+Full-Stack+Developer;Next.js%2C+TypeScript%2C+FastAPI%2C+Supabase;RAG+%26+pgvector+AI%2FLLM+Systems;Open+to+Remote+Roles+in+2027" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00FFAA&background=0D1117&center=true&vCenter=true&width=640&lines=Rhasan@dev+%7C+Full-Stack+Developer;Next.js%2C+TypeScript%2C+FastAPI%2C+Supabase;RAG+%26+pgvector+AI%2FLLM+Systems;Open+to+Remote+Roles+in+2027" alt="Typing SVG" />
 </div>
 
 <br/>
 
 <table>
   <tr>
-    <td width="62%" valign="top">
+    <td width="60%" valign="top">
 
-I'm a Senior Full Stack Developer working with Next.js, TypeScript, Supabase, and Prisma. I build production-grade web apps from secure databases to polished UIs, with hands-on AI/LLM integration through RAG and pgvector. I work remote, WFH, and freelance.
+**Senior Full Stack Developer:** Next.js, TypeScript, Supabase, Prisma. I build production-grade web apps from secure databases to polished UIs, with hands-on AI/LLM integration through RAG and pgvector. I work remote, WFH, and freelance, and I'm open to remote full-stack and AI/LLM roles in 2027.
 
 - BSc in Computer Science and Engineering, United International University, enrolled 2027
 - Focus: Next.js 15, TypeScript, Node.js, FastAPI, PostgreSQL, Docker, CI/CD
@@ -38,11 +87,11 @@ I'm a Senior Full Stack Developer working with Next.js, TypeScript, Supabase, an
 - 20+ production-ready applications shipped
 
     </td>
-    <td width="38%" align="center">
+    <td width="40%" align="center">
 
 <img src="assets/github-stats.svg" alt="GitHub Stats" width="100%" />
 
-</td>
+    </td>
   </tr>
 </table>
 
@@ -56,7 +105,7 @@ I'm a Senior Full Stack Developer working with Next.js, TypeScript, Supabase, an
 
 <div align="center">
 
-![Next.js](https://img.shields.io/badge/Next.js%2015-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Next.js 15](https://img.shields.io/badge/Next.js%2015-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
