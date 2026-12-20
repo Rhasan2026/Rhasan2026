@@ -23,6 +23,7 @@ class TestProfileContent(unittest.TestCase):
             "1.5 yrs", "—", "4213504162", "A13785782",
             "MD Helal Sarkar", "Mrs. Ruckshana Pervin", "14 Nov, 2000", "A+",
             "facebook.com", "@bscse.uiu.ac.bd", "JQWH+7F2",
+            "full-time or contract",
         ]:
             self.assertNotIn(forbidden, text, forbidden)
 

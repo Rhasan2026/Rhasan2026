@@ -34,7 +34,7 @@ I'm a Senior Full Stack Developer working with Next.js, TypeScript, Supabase, an
 - BSc in Computer Science and Engineering, United International University, enrolled 2027
 - Focus: Next.js 15, TypeScript, Node.js, FastAPI, PostgreSQL, Docker, CI/CD
 - Currently: OllamoMUI, a local LLM proxy with 26 models, RAG, memory, and a dashboard
-- Looking for: remote full-stack and AI/LLM roles in 2027, full-time or contract
+- Looking for: remote full-stack and AI/LLM roles in 2027
 - 20+ production-ready applications shipped
 
     </td>
