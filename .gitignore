@@ -1,2 +1,4 @@
 .worktrees/
 Rhasan Full stack dev CV.pdf
+__pycache__/
+*.pyc
