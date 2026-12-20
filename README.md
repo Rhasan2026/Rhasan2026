@@ -101,6 +101,142 @@
 
 <br/>
 
+## System Architecture
+
+```mermaid
+flowchart TD
+    Client[Client Browser] -->|HTTPS| Edge[Vercel Edge Network]
+    Edge -->|Next.js 15 App Router| UI[React UI Layer]
+    UI -->|Server Actions| API[FastAPI Backend]
+    API -->|SQL| DB[(PostgreSQL + Prisma)]
+    DB -->|pgvector| Vector[Vector Search]
+    API -->|RAG Pipeline| LLM[LLM Gateway 26 Models]
+    LLM -->|Memory| Cache[(Supabase Cache)]
+    UI -->|Auth| Auth[Supabase Auth]
+    API -->|CI/CD| Deploy[GitHub Actions Deploy]
+
+    style Client fill:#0D1117,stroke:#00FFAA,stroke-width:2px
+    style UI fill:#141417,stroke:#00D4FF,stroke-width:2px
+    style API fill:#141417,stroke:#3178C6,stroke-width:2px
+    style DB fill:#141417,stroke:#4169E1,stroke-width:2px
+    style LLM fill:#141417,stroke:#FF00AA,stroke-width:2px
+```
+
+<br/>
+
+---
+
+<br/>
+
+## Tech Stack Graph
+
+```mermaid
+graph LR
+    subgraph Frontend[Frontend]
+        N1[Next.js 15]:::premium
+        N2[React]:::premium
+        N3[TypeScript]:::premium
+        N4[Tailwind CSS]:::premium
+    end
+
+    subgraph Backend[Backend]
+        B1[FastAPI]:::premium
+        B2[Node.js]:::premium
+        B3[Supabase]:::premium
+    end
+
+    subgraph Data[Data & AI]
+        D1[PostgreSQL]:::premium
+        D2[Prisma ORM]:::premium
+        D3[pgvector]:::premium
+        D4[RAG Pipeline]:::premium
+        D5[26 LLM Models]:::premium
+    end
+
+    subgraph DevOps[DevOps]
+        O1[Docker]:::premium
+        O2[GitHub Actions]:::premium
+        O3[Linux]:::premium
+    end
+
+    N1 --- N2
+    N1 --- N3
+    N1 --- N4
+    B1 --- B2
+    B1 --- B3
+    D1 --- D2
+    D1 --- D3
+    D3 --- D4
+    D4 --- D5
+    O1 --- O2
+    O2 --- O3
+
+    classDef premium fill:#0D1117,stroke:#00FFAA,stroke-width:2px,color:#fff;
+```
+
+<br/>
+
+---
+
+<br/>
+
+## Career Timeline
+
+```mermaid
+timeline
+    title Career Journey
+    section Freelance
+        Apr 2023 - Present : Independent Full Stack and AI Developer
+        : 20+ production apps, 26+ AI models, Vercel + Linux
+    section CODERSOFT
+        Apr 2023 - Mar 2024 : Full-stack Developer
+        : Next.js, Python FastAPI, database optimization, secure APIs
+    section ClippingBD
+        13 Oct 2025 - 30 Mar 2026 : Developer
+        : Data analysis, full-stack dev, CI/CD pipelines, code reviews
+    section Education
+        2027 : BSc Computer Science and Engineering
+        : United International University
+```
+
+<br/>
+
+---
+
+<br/>
+
+## Project Relationship Graph
+
+```mermaid
+graph TB
+    P1[OllamoMUI]:::project
+    P2[Portfolio]:::project
+    P3[GradBridge]:::project
+
+    P1 -->|Local LLM Proxy| A1[26 Models]
+    P1 -->|RAG + Memory| A2[Dashboard]
+    P1 -->|Deploy| A3[Vercel]
+
+    P2 -->|Next.js + React| B1[TypeScript]
+    P2 -->|PostgreSQL + Prisma| B2[ORM]
+    P2 -->|Deploy| B3[Vercel]
+
+    P3 -->|AI Agent Workspace| C1[RAG Chat]
+    P3 -->|Diff Approval| C2[File Editing]
+    P3 -->|Deploy| C3[Vercel]
+
+    A1 -.->|Shared| B1
+    C1 -.->|Shared| A2
+
+    classDef project fill:#141417,stroke:#00FFAA,stroke-width:2px,color:#fff;
+```
+
+<br/>
+
+---
+
+<br/>
+
 ## What I Build
 
 <div align="center">
