@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-  <rect width="400" height="220" rx="12" fill="#0d1117" stroke="#21262d"/>
-  <text x="20" y="36" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#e6edf3">RhasanStudio</text>
-  <circle cx="284" cy="31" r="4" fill="#3fb950"/>
-  <text x="380" y="36" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#3fb950" text-anchor="end">OPEN TO WORK</text>
-  <line x1="20" y1="52" x2="380" y2="52" stroke="#21262d"/>
-  <text x="20" y="96" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#58a6ff">20+</text>
-  <text x="20" y="118" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8b949e">Production Apps</text>
-  <text x="210" y="96" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#58a6ff">26+</text>
-  <text x="210" y="118" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8b949e">AI Models Integrated</text>
-  <text x="20" y="158" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#58a6ff">+$490</text>
-  <text x="20" y="180" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8b949e">Fixed-Price Builds</text>
-  <text x="210" y="158" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#58a6ff">60</text>
-  <text x="210" y="180" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8b949e">Day Free Maintenance</text>
+  <rect width="400" height="220" rx="12" fill="#090A0F" stroke="#92400E"/>
+  <text x="20" y="36" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#F8FAFC">RhasanStudio</text>
+  <circle cx="284" cy="31" r="4" fill="#10B981"/>
+  <text x="380" y="36" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#10B981" text-anchor="end">OPEN TO WORK</text>
+  <line x1="20" y1="52" x2="380" y2="52" stroke="#292524"/>
+  <text x="20" y="96" font-family="Consolas, monospace" font-size="26" font-weight="bold" fill="#F59E0B">20+</text>
+  <text x="20" y="118" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#A8A29E">Production Apps</text>
+  <text x="210" y="96" font-family="Consolas, monospace" font-size="26" font-weight="bold" fill="#F59E0B">26+</text>
+  <text x="210" y="118" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#A8A29E">AI Models Integrated</text>
+  <text x="20" y="158" font-family="Consolas, monospace" font-size="26" font-weight="bold" fill="#F59E0B">+$490</text>
+  <text x="20" y="180" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#A8A29E">Fixed-Price Builds</text>
+  <text x="210" y="158" font-family="Consolas, monospace" font-size="26" font-weight="bold" fill="#F59E0B">60</text>
+  <text x="210" y="180" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#A8A29E">Day Free Maintenance</text>
 </svg>

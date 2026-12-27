@@ -4,7 +4,7 @@ import xml.etree.ElementTree as ET
 
 class TestProfileHeader(unittest.TestCase):
     def test_header_identity_and_status(self):
-        root = ET.parse("assets/header.svg").getroot()
+        root = ET.parse("assets/header-steampunk-2027.svg").getroot()
         text = " ".join(
             "".join(element.itertext())
             for element in root.iter()

@@ -48,7 +48,7 @@ class TestProfileContent(unittest.TestCase):
     def test_old_username_absent_from_all_tracked_files(self):
         files = [
             "README.md",
-            "assets/header.svg",
+            "assets/header-steampunk-2027.svg",
             "assets/footer.svg",
             ".github/workflows/update-readme.yml",
             ".github/workflows/snake.yml",

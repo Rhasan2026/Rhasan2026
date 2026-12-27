@@ -29,8 +29,8 @@ jobs:
         with:
           github_user_name: Rhasan2026
           outputs: |
-            assets/snake.svg?color_snake=#58A6FF&color_dots=#d1d5db,#9be9a8,#40c463,#30a14e,#216e39
-            assets/snake-dark.svg?color_snake=#58A6FF&color_dots=#0d1117,#01311f,#034525,#0f6d31,#3FB950&color_background=#0A0A0B
+            assets/snake.svg?color_snake=#D97706&color_dots=#e7e5e4,#fde68a,#f59e0b,#d97706,#92400e
+            assets/snake-dark.svg?color_snake=#F59E0B&color_dots=#161b22,#451a03,#92400e,#d97706,#f59e0b&color_background=#090A0F
 
       - name: Commit changes
         run: |

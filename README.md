@@ -6,25 +6,13 @@
 
 </div>
 
-Rakibul Hasan (Rhasan@dev) is a web developer in Chirirbandar, Dinajpur 5240, Bangladesh, and founder of RhasanStudio, a software company in Chirirbandar. I provide in-person web design and software services in Chirirbandar, Ranirbandar, Parbatipur, Dinajpur Sadar, Khansama and Saidpur, and remote full-stack, AI/RAG and SaaS engineering for clients in the US, UK, EU, Canada, Australia and the UAE/Saudi Arabia.
-
 <div align="center">
-
-  <img src="assets/header.svg" alt="Rakibul Hasan, Rhasan@dev, Full-Stack Developer" width="100%" />
-
-  <br/>
-
-  <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-3FB950?style=for-the-badge" alt="Open to work" />
-  <img src="https://img.shields.io/badge/REMOTE%20WORLDWIDE-58A6FF?style=for-the-badge" alt="Remote worldwide" />
-  <img src="https://img.shields.io/badge/CHIRIRBANDAR%205240-21262D?style=for-the-badge" alt="Chirirbandar, Dinajpur 5240" />
-
+  <img src="assets/header-steampunk-2027.svg" width="100%" alt="RhasanStudio Cyber-Steampunk Banner" />
 </div>
 
-## Hi, I'm Rakibul Hasan (Rhasan@dev)
+Rakibul Hasan (Rhasan@dev) is a web developer in Chirirbandar, Dinajpur 5240, Bangladesh, and founder of RhasanStudio, a software company in Chirirbandar. I provide in-person web design and software services in Chirirbandar, Ranirbandar, Parbatipur, Dinajpur Sadar, Khansama and Saidpur, and remote full-stack, AI/RAG and SaaS engineering for clients in the US, UK, EU, Canada, Australia and the UAE/Saudi Arabia.
 
-<table>
-  <tr>
-    <td width="62%" valign="top">
+## Hi, I'm Rakibul Hasan (Rhasan@dev)
 
 I build web applications and AI systems with Next.js, TypeScript, FastAPI and PostgreSQL, from database schema to interface. I work remotely and on freelance projects, and I am open to remote full-stack and AI/LLM roles in 2027.
 
@@ -36,11 +24,29 @@ I build web applications and AI systems with Next.js, TypeScript, FastAPI and Po
 - Looking for: remote full-stack and AI/LLM roles in 2027
 - 20+ production-ready applications shipped
 
+<div align="center">
+  <img src="assets/github-stats.svg" alt="RhasanStudio highlights" />
+</div>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Core Engineering</strong><br/>
+      <sub>Rust, Next.js, TypeScript, FastAPI and high-concurrency backends.</sub>
     </td>
-    <td width="38%" align="center">
-
-<img src="assets/github-stats.svg" alt="RhasanStudio highlights" width="100%" />
-
+    <td width="50%" valign="top">
+      <strong>AI and RAG Engines</strong><br/>
+      <sub>Custom LLM routing, pgvector pipelines and autonomous agents.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Fixed-Tier Launchpads</strong><br/>
+      <sub>Transparent builds starting at <b>$490</b> with 60-day warranty.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Pro Post-Production</strong><br/>
+      <sub>High-volume studio retouching from $0.25 per image.</sub>
     </td>
   </tr>
 </table>
@@ -59,40 +65,24 @@ Prices are fixed before work starts, you work directly with the lead architect (
 - **SEO, GEO and AEO growth:** technical SEO, programmatic SEO, schema audits and llms.txt so brands rank on Google, ChatGPT and Perplexity. [Growth services](https://rhasan.codernesthq.online/growth)
 - **Free tools:** WebP image optimizer, AI image generator and architecture playbooks. [Free tools](https://rhasan.codernesthq.online/free-tools)
 
----
+<details>
+<summary><b>How engagements work</b></summary>
 
-## Local Services in Chirirbandar Dinajpur 5240
+- Fixed-price proposal within 24 hours, scoped from the public tiers at [Services](https://rhasan.codernesthq.online/services) (builds from $490 to $20,000).
+- Billed in USD via Stripe for overseas clients; local clients can pay in BDT.
+- You work directly with the lead architect for the whole build. No account managers, no hand-offs.
+- 100% code ownership at handover, plus a 60-day free maintenance warranty on every build.
+- Free tools ([WebP optimizer and AI image generator](https://rhasan.codernesthq.online/free-tools)) are open to everyone and link straight into the studio and services.
 
-Looking for a web developer in Chirirbandar or website design in Chirirbandar 5240? RhasanStudio is a local IT agency in Chirirbandar, Dinajpur (5240) offering in-person website and software consultation in Chirirbandar Bazar, Ghughuratali and Ranirbandar (website design Ranirbandar), and across the unions of Ambaria, Punotti, Fatejangpur, Isabpur, Nasratpur, Saitara, Abdulpur, Alokdihi, Tentulia and Bhiail. Nearby towns served in person include Parbatipur, Dinajpur Sadar, Khansama and Saidpur, so whether you search for a software company near Dinajpur Sadar, IT services near Saidpur or a web developer near Parbatipur, you can meet in person or remotely.
-
-Practical systems for local sectors, every one starting with a fixed-price quote from [Services](https://rhasan.codernesthq.online/services): schools, colleges and madrasahs (school management software, madrasah result websites, college admission websites in Ranirbandar); rice mills, traders and dealers (rice-mill accounting and inventory software, POS and dealer management software); clinics, pharmacies and diagnostic centres (diagnostic centre software, pharmacy POS, clinic websites); shops, showrooms and Facebook commerce (e-commerce websites, product photo editing); coaching centres and NGOs (coaching centre management software, NGO websites).
-
-Bangla terms locals actually search: চিরিরবন্দর ওয়েব ডেভেলপার, চিরিরবন্দর সফটওয়্যার কোম্পানি, রাণীরবন্দর ওয়েবসাইট ডিজাইন, ওয়েবসাইট তৈরি চিরিরবন্দর দিনাজপুর.
-
-[Find RhasanStudio, Chirirbandar, Dinajpur 5240 on Google Maps](https://www.google.com/maps/search/?api=1&query=RhasanStudio+Chirirbandar+Dinajpur+5240) · [Call +880 1774-471120](tel:+8801774471120)
-
----
-
-## Global Remote Services
-
-Based in Chirirbandar, working worldwide. International startups and agencies hire RhasanStudio as a remote Next.js agency for US and Canada startups, a remote full-stack engineering studio for the UK and Europe (GDPR-ready SaaS development), an offshore AI development partner for North America, a SaaS and AI partner for Dubai, UAE and Saudi Arabia, and a remote web app and AI agency for Australia. Overseas clients get senior execution at a fixed USD price (builds from $490 to $20,000, billed in USD/Stripe) instead of $150/hr agency overhead, direct architect access, and replies within 24 hours. Start with [Next.js development](https://rhasan.codernesthq.online/solutions/nextjs-development-agency), [AI SaaS development](https://rhasan.codernesthq.online/solutions/ai-saas-development-company) or [technical SEO audits](https://rhasan.codernesthq.online/solutions/technical-seo-audit-services), or scope a project at [rhasan.codernesthq.online](https://rhasan.codernesthq.online/).
+</details>
 
 ---
 
 ## Architecture
 
-```mermaid
-flowchart TD
-    Client[Client Browser] -->|HTTPS| Edge[Vercel Edge Network]
-    Edge -->|Next.js 15 App Router| UI[React UI Layer]
-    UI -->|Server Actions| API[FastAPI Backend]
-    API -->|SQL| DB[(PostgreSQL + Prisma)]
-    DB -->|pgvector| Vector[Vector Search]
-    API -->|RAG Pipeline| LLM[LLM Gateway 26 Models]
-    LLM -->|Memory| Cache[(Supabase Cache)]
-    UI -->|Auth| Auth[Supabase Auth]
-    API -->|CI/CD| Deploy[GitHub Actions Deploy]
-```
+<div align="center">
+  <img src="assets/architecture.svg" width="100%" alt="System architecture: Client Browser to Vercel Edge to Next.js UI to FastAPI and Rust Core to PostgreSQL with pgvector to LLM Gateway with RAG" />
+</div>
 
 ---
 
@@ -112,6 +102,49 @@ flowchart TD
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-3FB950?style=for-the-badge&logo=githubactions&logoColor=white)
 
 </div>
+
+---
+
+## Local Services in Chirirbandar Dinajpur 5240
+
+Looking for a web developer in Chirirbandar or website design in Chirirbandar 5240? RhasanStudio is a local IT agency in Chirirbandar, Dinajpur (5240) for website design Chirirbandar businesses and institutes can actually use, with in-person consultation in Chirirbandar, Ranirbandar, Parbatipur, Dinajpur Sadar, Khansama and Saidpur.
+
+<details>
+<summary><b>Service areas, local systems and Bangla search terms</b></summary>
+
+In-person service covers Chirirbandar Bazar, Ghughuratali and Ranirbandar (website design Ranirbandar), plus the unions of Ambaria, Punotti, Fatejangpur, Isabpur, Nasratpur, Saitara, Abdulpur, Alokdihi, Tentulia and Bhiail. Nearby towns served in person include Parbatipur, Dinajpur Sadar, Khansama and Saidpur, so whether you search for a software company near Dinajpur Sadar, IT services near Saidpur or a web developer near Parbatipur, you can meet in person or remotely.
+
+Practical systems for local sectors, every one starting with a fixed-price quote from [Services](https://rhasan.codernesthq.online/services):
+
+- Schools, colleges and madrasahs: school management software, madrasah result websites, college admission websites in Ranirbandar
+- Rice mills, traders and dealers: rice-mill accounting and inventory software, POS and dealer management software
+- Clinics, pharmacies and diagnostic centres: diagnostic centre software, pharmacy POS, clinic websites
+- Shops, showrooms and Facebook commerce: e-commerce websites, product photo editing
+- Coaching centres and NGOs: coaching centre management software, NGO websites
+
+Bangla terms locals actually search: চিরিরবন্দর ওয়েব ডেভেলপার, চিরিরবন্দর সফটওয়্যার কোম্পানি, রাণীরবন্দর ওয়েবসাইট ডিজাইন, ওয়েবসাইট তৈরি চিরিরবন্দর দিনাজপুর.
+
+[Find RhasanStudio, Chirirbandar, Dinajpur 5240 on Google Maps](https://www.google.com/maps/search/?api=1&query=RhasanStudio+Chirirbandar+Dinajpur+5240) · [Call +880 1774-471120](tel:+8801774471120)
+
+</details>
+
+---
+
+## Global Remote Services
+
+Based in Chirirbandar, working worldwide. Overseas clients get senior execution at a fixed USD price (builds from $490 to $20,000, billed in USD/Stripe) instead of $150/hr agency overhead, direct architect access, and replies within 24 hours.
+
+<details>
+<summary><b>Regional solutions and engagement terms</b></summary>
+
+- US and Canada: remote Next.js agency for US startups, offshore AI development partner for North America
+- UK and Europe: remote full-stack engineering studio for the UK, GDPR-ready SaaS development for Europe
+- UAE and Saudi Arabia: SaaS and AI web development for Dubai and the wider GCC, e-commerce website and photo studio services for UAE brands
+- Australia: remote web app and AI agency for Australian startups
+
+Start with [Next.js development](https://rhasan.codernesthq.online/solutions/nextjs-development-agency), [AI SaaS development](https://rhasan.codernesthq.online/solutions/ai-saas-development-company) or [technical SEO audits](https://rhasan.codernesthq.online/solutions/technical-seo-audit-services), or scope a project at [rhasan.codernesthq.online](https://rhasan.codernesthq.online/).
+
+</details>
 
 ---
 
@@ -145,25 +178,14 @@ flowchart TD
 
 ## Featured Projects
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <strong>OllamoMUI</strong><br/><br/>
-      Local LLM proxy for 26 free models with RAG, memory, and a dashboard.<br/><br/>
-      <a href="https://rhasan.codernesthq.online/work"><img src="https://img.shields.io/badge/Case-Study-21262D?style=flat-square" alt="OllamoMUI case study" /></a>
-    </td>
-    <td align="center" width="33%">
-      <strong>Full Stack Developer Portfolio</strong><br/><br/>
-      Next.js, React, TypeScript, PostgreSQL, Prisma, Vercel developer portfolio.<br/><br/>
-      <a href="https://rhasan.codernesthq.online/"><img src="https://img.shields.io/badge/Case-Study-21262D?style=flat-square" alt="Portfolio case study" /></a>
-    </td>
-    <td align="center" width="33%">
-      <strong>GradBridge</strong><br/><br/>
-      Multi-user AI agent workspace with RAG chat and diff-approved file editing.<br/><br/>
-      <a href="https://rhasan.codernesthq.online/work"><img src="https://img.shields.io/badge/Case-Study-21262D?style=flat-square" alt="GradBridge case study" /></a>
-    </td>
-  </tr>
-</table>
+**OllamoMUI**: Local LLM proxy for 26 free models with RAG, memory, and a dashboard.
+<a href="https://rhasan.codernesthq.online/work"><img src="https://img.shields.io/badge/Case-Study-92400E?style=flat-square" alt="OllamoMUI case study" /></a>
+
+**Full Stack Developer Portfolio**: Next.js, React, TypeScript, PostgreSQL, Prisma, Vercel developer portfolio.
+<a href="https://rhasan.codernesthq.online/"><img src="https://img.shields.io/badge/Case-Study-92400E?style=flat-square" alt="Portfolio case study" /></a>
+
+**GradBridge**: Multi-user AI agent workspace with RAG chat and diff-approved file editing.
+<a href="https://rhasan.codernesthq.online/work"><img src="https://img.shields.io/badge/Case-Study-92400E?style=flat-square" alt="GradBridge case study" /></a>
 
 ---
 
@@ -181,10 +203,10 @@ flowchart TD
 
 <!-- STATS:START -->
 <div align="center">
-  <img src="https://img.shields.io/github/followers/Rhasan2026?style=for-the-badge&logo=github&label=Followers&color=58A6FF" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/Rhasan2026?style=for-the-badge&logo=github&label=Total%20Stars&color=6E7681" alt="Stars" />
-  <img src="https://img.shields.io/github/commit-activity/t/Rhasan2026?style=for-the-badge&logo=git&label=Commits%2FWeek&color=3FB950" alt="Commits/Week" />
-  <img src="https://img.shields.io/github/repo-size/Rhasan2026/Rhasan2026?style=for-the-badge&logo=github&label=Repo%20Size&color=21262D" alt="Repo Size" />
+  <img src="https://img.shields.io/github/followers/Rhasan2026?style=for-the-badge&logo=github&label=Followers&color=B45309" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/Rhasan2026?style=for-the-badge&logo=github&label=Total%20Stars&color=78716C" alt="Stars" />
+  <img src="https://img.shields.io/github/commit-activity/t/Rhasan2026?style=for-the-badge&logo=git&label=Commits%2FWeek&color=92400E" alt="Commits/Week" />
+  <img src="https://img.shields.io/github/repo-size/Rhasan2026/Rhasan2026?style=for-the-badge&logo=github&label=Repo%20Size&color=292524" alt="Repo Size" />
   <img src="assets/top-languages.svg" alt="Core Stack" />
 </div>
 <!-- STATS:END -->

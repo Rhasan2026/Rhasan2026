@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200">
-  <rect width="400" height="200" rx="12" fill="#0d1117" stroke="#21262d"/>
-  <text x="20" y="34" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#e6edf3">Core Stack</text>
-  <text x="20" y="66" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#e6edf3">TypeScript</text>
-  <rect x="118" y="56" width="200" height="9" rx="4" fill="#21262d"/>
-  <rect x="118" y="56" width="180" height="9" rx="4" fill="#3178c6"/>
-  <text x="330" y="66" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8b949e">90%</text>
-  <text x="20" y="92" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#e6edf3">Python</text>
-  <rect x="118" y="82" width="200" height="9" rx="4" fill="#21262d"/>
-  <rect x="118" y="82" width="120" height="9" rx="4" fill="#3572a5"/>
-  <text x="330" y="92" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8b949e">60%</text>
-  <text x="20" y="118" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#e6edf3">JavaScript</text>
-  <rect x="118" y="108" width="200" height="9" rx="4" fill="#21262d"/>
-  <rect x="118" y="108" width="80" height="9" rx="4" fill="#f1e05a"/>
-  <text x="330" y="118" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8b949e">40%</text>
-  <text x="20" y="144" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#e6edf3">HTML/CSS</text>
-  <rect x="118" y="134" width="200" height="9" rx="4" fill="#21262d"/>
-  <rect x="118" y="134" width="60" height="9" rx="4" fill="#e34c26"/>
-  <text x="330" y="144" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8b949e">30%</text>
-  <text x="20" y="170" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#e6edf3">Other</text>
-  <rect x="118" y="160" width="200" height="9" rx="4" fill="#21262d"/>
-  <rect x="118" y="160" width="40" height="9" rx="4" fill="#8b949e"/>
-  <text x="330" y="170" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8b949e">20%</text>
+  <rect width="400" height="200" rx="12" fill="#090A0F" stroke="#92400E"/>
+  <text x="20" y="34" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#F8FAFC">Core Stack</text>
+  <text x="20" y="66" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#E7E5E4">TypeScript</text>
+  <rect x="118" y="56" width="200" height="9" rx="4" fill="#292524"/>
+  <rect x="118" y="56" width="180" height="9" rx="4" fill="#F59E0B" opacity="0.95"/>
+  <text x="330" y="66" font-family="Consolas, monospace" font-size="12" fill="#A8A29E">90%</text>
+  <text x="20" y="92" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#E7E5E4">Python</text>
+  <rect x="118" y="82" width="200" height="9" rx="4" fill="#292524"/>
+  <rect x="118" y="82" width="120" height="9" rx="4" fill="#F59E0B" opacity="0.8"/>
+  <text x="330" y="92" font-family="Consolas, monospace" font-size="12" fill="#A8A29E">60%</text>
+  <text x="20" y="118" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#E7E5E4">JavaScript</text>
+  <rect x="118" y="108" width="200" height="9" rx="4" fill="#292524"/>
+  <rect x="118" y="108" width="80" height="9" rx="4" fill="#F59E0B" opacity="0.65"/>
+  <text x="330" y="118" font-family="Consolas, monospace" font-size="12" fill="#A8A29E">40%</text>
+  <text x="20" y="144" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#E7E5E4">HTML/CSS</text>
+  <rect x="118" y="134" width="200" height="9" rx="4" fill="#292524"/>
+  <rect x="118" y="134" width="60" height="9" rx="4" fill="#F59E0B" opacity="0.5"/>
+  <text x="330" y="144" font-family="Consolas, monospace" font-size="12" fill="#A8A29E">30%</text>
+  <text x="20" y="170" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#E7E5E4">Other</text>
+  <rect x="118" y="160" width="200" height="9" rx="4" fill="#292524"/>
+  <rect x="118" y="160" width="40" height="9" rx="4" fill="#F59E0B" opacity="0.35"/>
+  <text x="330" y="170" font-family="Consolas, monospace" font-size="12" fill="#A8A29E">20%</text>
 </svg>
