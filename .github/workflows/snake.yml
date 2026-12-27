@@ -10,22 +10,27 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: generate-snake
+  cancel-in-progress: false
+
 jobs:
   snake:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           ref: main   # snake output branch is main (profile repo)
 
       - name: Generate github-contribution-grid-snake SVG
-        uses: Platane/snk@v3
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
           github_user_name: Rhasan2026
           outputs: |
-            assets/snake.svg?color_snake=#00FFAA&color_dots=#d1d5db,#9be9a8,#40c463,#30a14e,#216e39
-            assets/snake-dark.svg?color_snake=#FF00AA&color_dots=#0d1117,#01311f,#034525,#0f6d31,#00FFAA&color_background=#0A0A0B
+            assets/snake.svg?color_snake=#58A6FF&color_dots=#d1d5db,#9be9a8,#40c463,#30a14e,#216e39
+            assets/snake-dark.svg?color_snake=#58A6FF&color_dots=#0d1117,#01311f,#034525,#0f6d31,#3FB950&color_background=#0A0A0B
 
       - name: Commit changes
         run: |

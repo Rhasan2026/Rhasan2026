@@ -41,7 +41,7 @@ class TestProfileContent(unittest.TestCase):
             "rhasan-dev-bd-com.vercel.app", "ollamomui.vercel.app",
             "grad-bridge-beta.vercel.app",
             "<script", "application/ld+json", "<meta ",
-            "160+", "Day Streak", "Dhaka BD",
+            "160+", "Day Streak", "Dhaka BD", "herokuapp.com",
         ]:
             self.assertNotIn(forbidden, text, forbidden)
 

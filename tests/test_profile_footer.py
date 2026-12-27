@@ -16,7 +16,7 @@ class TestProfileFooter(unittest.TestCase):
         for required in [
             "Rakibul Hasan",
             "Rhasan@dev",
-            "Clean code, relentless optimization, robust DevOps, flawless systems.",
+            "Fixed-price Next.js, AI/RAG and studio services, from Chirirbandar to worldwide.",
             "Chirirbandar, Dinajpur 5240",
         ]:
             self.assertIn(required, text, required)
