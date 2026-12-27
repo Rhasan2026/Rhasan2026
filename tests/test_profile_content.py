@@ -42,6 +42,7 @@ class TestProfileContent(unittest.TestCase):
             "grad-bridge-beta.vercel.app",
             "<script", "application/ld+json", "<meta ",
             "160+", "Day Streak", "Dhaka BD", "herokuapp.com",
+            "![Next.js](", "![TypeScript](", "![Docker](",
         ]:
             self.assertNotIn(forbidden, text, forbidden)
 

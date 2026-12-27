@@ -16,7 +16,7 @@ Rakibul Hasan (Rhasan@dev) is a web developer in Chirirbandar, Dinajpur 5240, Ba
 
   <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-3FB950?style=for-the-badge" alt="Open to work" />
   <img src="https://img.shields.io/badge/REMOTE%20WORLDWIDE-B45309?style=for-the-badge" alt="Remote worldwide" />
-  <img src="https://img.shields.io/badge/CHIRIRBANDAR%205240-292524?style=for-the-badge" alt="Chirirbandar, Dinajpur 5240" />
+  <img src="https://img.shields.io/badge/CHIRIRBANDAR%205240-78350F?style=for-the-badge" alt="Chirirbandar, Dinajpur 5240" />
 
 </div>
 
@@ -114,20 +114,20 @@ Start with [Next.js development](https://rhasan.codernesthq.online/solutions/nex
 
 ## Stack
 
-<div align="center">
+The core toolchain in one compact table.
 
-![Next.js](https://img.shields.io/badge/Next.js%2015-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-B45309?style=for-the-badge&logo=githubactions&logoColor=white)
-
-</div>
+| Technology | Role |
+|---|---|
+| Next.js | Web and SaaS builds |
+| TypeScript | Type-safe frontend and backend code |
+| Node.js | JavaScript runtime for services and tooling |
+| FastAPI | Python API layer |
+| Supabase | Database and auth backend |
+| Prisma | Type-safe database access |
+| PostgreSQL | Relational database |
+| pgvector | Vector search for RAG |
+| Docker | Containerized deployment |
+| CI/CD | Test and deploy pipelines |
 
 ---
 
@@ -166,17 +166,17 @@ Start with [Next.js development](https://rhasan.codernesthq.online/solutions/nex
     <td align="center" width="33%">
       <strong>OllamoMUI</strong><br/><br/>
       Local LLM proxy for 26 free models with RAG, memory, and a dashboard.<br/><br/>
-      <a href="https://rhasan.codernesthq.online/work"><img src="https://img.shields.io/badge/Case-Study-21262D?style=flat-square" alt="OllamoMUI case study" /></a>
+      <a href="https://rhasan.codernesthq.online/work"><img src="https://img.shields.io/badge/Case-Study-B45309?style=flat-square" alt="OllamoMUI case study" /></a>
     </td>
     <td align="center" width="33%">
       <strong>Full Stack Developer Portfolio</strong><br/><br/>
       Next.js, React, TypeScript, PostgreSQL, Prisma, Vercel developer portfolio.<br/><br/>
-      <a href="https://rhasan.codernesthq.online/"><img src="https://img.shields.io/badge/Case-Study-21262D?style=flat-square" alt="Portfolio case study" /></a>
+      <a href="https://rhasan.codernesthq.online/"><img src="https://img.shields.io/badge/Case-Study-B45309?style=flat-square" alt="Portfolio case study" /></a>
     </td>
     <td align="center" width="33%">
       <strong>GradBridge</strong><br/><br/>
       Multi-user AI agent workspace with RAG chat and diff-approved file editing.<br/><br/>
-      <a href="https://rhasan.codernesthq.online/work"><img src="https://img.shields.io/badge/Case-Study-21262D?style=flat-square" alt="GradBridge case study" /></a>
+      <a href="https://rhasan.codernesthq.online/work"><img src="https://img.shields.io/badge/Case-Study-B45309?style=flat-square" alt="GradBridge case study" /></a>
     </td>
   </tr>
 </table>
@@ -198,9 +198,9 @@ Start with [Next.js development](https://rhasan.codernesthq.online/solutions/nex
 <!-- STATS:START -->
 <div align="center">
   <img src="https://img.shields.io/github/followers/Rhasan2026?style=for-the-badge&logo=github&label=Followers&color=B45309" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/Rhasan2026?style=for-the-badge&logo=github&label=Total%20Stars&color=78716C" alt="Stars" />
+  <img src="https://img.shields.io/github/stars/Rhasan2026?style=for-the-badge&logo=github&label=Total%20Stars&color=D97706" alt="Stars" />
   <img src="https://img.shields.io/github/commit-activity/t/Rhasan2026?style=for-the-badge&logo=git&label=Commits%2FWeek&color=92400E" alt="Commits/Week" />
-  <img src="https://img.shields.io/github/repo-size/Rhasan2026/Rhasan2026?style=for-the-badge&logo=github&label=Repo%20Size&color=292524" alt="Repo Size" />
+  <img src="https://img.shields.io/github/repo-size/Rhasan2026/Rhasan2026?style=for-the-badge&logo=github&label=Repo%20Size&color=78350F" alt="Repo Size" />
   <img src="assets/top-languages.svg" alt="Core Stack" />
 </div>
 <!-- STATS:END -->
@@ -220,11 +220,11 @@ Start with [Next.js development](https://rhasan.codernesthq.online/solutions/nex
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=google-chrome&logoColor=white&style=for-the-badge)](https://rhasan.codernesthq.online/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/rakibul-hasan-khan-uiu/)
-[![X (Twitter)](https://img.shields.io/badge/X-000000?logo=x&logoColor=white&style=for-the-badge)](https://twitter.com/Rakibulhas35269)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:rbkhan00009@gmail.com)
-[![Phone](https://img.shields.io/badge/Phone-%2B8801774471120-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+8801774471120)
+[![Portfolio](https://img.shields.io/badge/Portfolio-B45309?logo=google-chrome&logoColor=white&style=for-the-badge)](https://rhasan.codernesthq.online/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-D97706?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/rakibul-hasan-khan-uiu/)
+[![X (Twitter)](https://img.shields.io/badge/X-92400E?logo=x&logoColor=white&style=for-the-badge)](https://twitter.com/Rakibulhas35269)
+[![Gmail](https://img.shields.io/badge/Gmail-78350F?logo=gmail&logoColor=white&style=for-the-badge)](mailto:rbkhan00009@gmail.com)
+[![Phone](https://img.shields.io/badge/Phone-%2B8801774471120-F59E0B?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+8801774471120)
 
 </div>
 

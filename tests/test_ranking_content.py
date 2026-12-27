@@ -61,6 +61,18 @@ class TestRankingContent(unittest.TestCase):
         ]:
             self.assertIn(required, text, required)
 
+    def test_repo_map_present(self):
+        doc = Path("docs/repo-map.md")
+        self.assertTrue(doc.exists())
+        text = doc.read_text(encoding="utf-8")
+        for required in [
+            "README.md",
+            "assets/header-steampunk-2027.svg",
+            "scripts/update-readme-stats.mjs",
+            "docs/ranking/chirirbandar-global-seo-playbook.md",
+        ]:
+            self.assertIn(required, text, required)
+
     def test_tests_run_in_ci(self):
         workflow = Path(".github/workflows/tests.yml")
         self.assertTrue(workflow.exists())
