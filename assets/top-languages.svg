@@ -13,7 +13,7 @@
   <rect width="400" height="200" fill="url(#langGrad)" rx="10"/>
   <rect x="2" y="2" width="396" height="196" fill="none" stroke="#30363d" stroke-width="1" rx="9"/>
 
-  <text x="200" y="28" font-family="Arial, sans-serif" font-size="14" fill="#00FFAA" text-anchor="middle" font-weight="bold">Top Languages</text>
+  <text x="200" y="28" font-family="Arial, sans-serif" font-size="14" fill="#00FFAA" text-anchor="middle" font-weight="bold">Core Stack</text>
 
   <g transform="translate(95, 112)" filter="url(#donutGlow)">
     <circle r="52" cx="0" cy="0" fill="none" stroke="#21262d" stroke-width="20"/>
@@ -49,5 +49,5 @@
     <text x="190" y="98" font-size="11" fill="#8b949e" text-anchor="end" font-weight="bold">20%</text>
   </g>
 
-  <text x="200" y="190" font-family="Arial, sans-serif" font-size="9" fill="#8b949e" text-anchor="middle">Based on recent public repositories</text>
+  <text x="200" y="190" font-family="Arial, sans-serif" font-size="9" fill="#8b949e" text-anchor="middle">Core stack proficiency</text>
 </svg>

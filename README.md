@@ -1,96 +1,12 @@
-<!-- ============================================================
-     SEO / STRUCTURED DATA
-     Machine-readable metadata for search engines and AI crawlers.
-     Keep the JSON-LD valid JSON; validate edits before committing.
-     ============================================================ -->
-<div>
-  <!-- General meta -->
-  <meta name="description" content="Rakibul Hasan (Rhasan@dev) - Senior Full Stack Developer. Next.js, TypeScript, Supabase, Prisma, AI/LLM and RAG systems. Open to remote full-stack and AI/LLM roles in 2027." />
-  <meta name="keywords" content="Rakibul Hasan, Rhasan@dev, Full Stack Developer, Next.js, TypeScript, Supabase, Prisma, PostgreSQL, FastAPI, AI, LLM, RAG, pgvector, remote developer, 2027, Open to Work" />
-  <meta name="author" content="Rakibul Hasan" />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
+<div align="center">
 
-  <!-- Open Graph -->
-  <meta property="og:type" content="profile" />
-  <meta property="og:site_name" content="Rhasan@dev" />
-  <meta property="og:locale" content="en_US" />
-  <meta property="og:title" content="Rakibul Hasan (Rhasan@dev) - Senior Full Stack Developer" />
-  <meta property="og:description" content="Full-stack developer open to remote roles in 2027. Next.js, TypeScript, Supabase, AI/LLM, RAG." />
-  <meta property="og:url" content="https://github.com/Rhasan2026" />
-  <meta property="og:image" content="https://github.com/Rhasan2026.png" />
-  <meta property="og:image:alt" content="Rakibul Hasan (Rhasan@dev), Senior Full Stack Developer" />
+🏠 [Home](#hi-im-rakibul-hasan-rhasandev) · 🛠️ [Services](#services) · 📍 [Chirirbandar, Dinajpur](#local-services-in-chirirbandar-dinajpur-5240) · 🌍 [Global Remote](#global-remote-services) · 💼 [Experience](#experience) · 🚀 [Featured Projects](#featured-projects) · 📬 [Contact](#contact)
 
-  <!-- Twitter / X card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Rakibul Hasan (Rhasan@dev) - Senior Full Stack Developer" />
-  <meta name="twitter:description" content="Full-stack developer open to remote roles in 2027. Next.js, TypeScript, Supabase, AI/LLM, RAG." />
-  <meta name="twitter:image" content="https://github.com/Rhasan2026.png" />
+**Portfolio:** [rhasan.codernesthq.online](https://rhasan.codernesthq.online/)
 
-  <link rel="canonical" href="https://github.com/Rhasan2026" />
-
-  <!-- JSON-LD: Person schema for rich results and AI answer engines -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "@id": "https://github.com/Rhasan2026#person",
-    "name": "Rakibul Hasan",
-    "alternateName": "Rhasan@dev",
-    "url": "https://github.com/Rhasan2026",
-    "image": {
-      "@type": "ImageObject",
-      "url": "https://github.com/Rhasan2026.png",
-      "caption": "Rakibul Hasan (Rhasan@dev)"
-    },
-    "description": "Senior Full Stack Developer and AI builder specializing in Next.js, TypeScript, FastAPI, Supabase, Prisma, PostgreSQL with pgvector, RAG and AI/LLM systems. Open to remote full-stack and AI/LLM roles in 2027.",
-    "jobTitle": "Senior Full Stack Developer",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "Independent",
-      "legalName": "Freelance",
-      "description": "Self-employed full-stack and AI developer"
-    },
-    "knowsAbout": [
-      "Next.js",
-      "TypeScript",
-      "React",
-      "Node.js",
-      "FastAPI",
-      "Supabase",
-      "Prisma",
-      "PostgreSQL",
-      "pgvector",
-      "Docker",
-      "CI/CD",
-      "AI/LLM",
-      "RAG",
-      "Full Stack Development"
-    ],
-    "knowsLanguage": [
-      "English",
-      "Bengali",
-      "Hindi"
-    ],
-    "email": "rbkhan00009@gmail.com",
-    "telephone": "+8801774471120",
-    "homeLocation": {
-      "@type": "Place",
-      "name": "Remote worldwide",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Remote",
-        "addressCountry": "Worldwide"
-      }
-    },
-    "sameAs": [
-      "https://github.com/Rhasan2026",
-      "https://www.linkedin.com/in/rakibul-hasan-khan-uiu/",
-      "https://twitter.com/Rakibulhas35269",
-      "https://rhasan-dev-bd-com.vercel.app/"
-    ]
-  }
-  </script>
 </div>
+
+Rakibul Hasan (Rhasan@dev) is a web developer in Chirirbandar, Dinajpur 5240, Bangladesh, and founder of RhasanStudio, a software company in Chirirbandar. I provide in-person web design and software services in Chirirbandar, Ranirbandar, Parbatipur, Dinajpur Sadar, Khansama and Saidpur, and remote full-stack, AI/RAG and SaaS engineering for clients in the US, UK, EU, Canada, Australia and the UAE/Saudi Arabia.
 
 <div align="center">
 
@@ -126,6 +42,8 @@
 **Senior Full Stack Developer** Next.js, TypeScript, Supabase, Prisma. I build production-grade web apps from secure databases to polished UIs, with hands-on AI/LLM integration through RAG and pgvector. I work remote, WFH, and freelance, and I'm open to remote full-stack and AI/LLM roles in 2027.
 
 - BSc in Computer Science and Engineering, United International University, enrolled 2027
+- Based in Chirirbandar, Dinajpur 5240, Bangladesh; serving local clients in person and global clients remotely
+- RhasanStudio: fixed-price builds from $490 with a 60-day free maintenance warranty
 - Focus: Next.js 15, TypeScript, Node.js, FastAPI, PostgreSQL, Docker, CI/CD
 - Currently: OllamoMUI, a local LLM proxy with 26 models, RAG, memory, and a dashboard
 - Looking for: remote full-stack and AI/LLM roles in 2027
@@ -134,7 +52,7 @@
     </td>
     <td width="40%" align="center">
 
-<img src="assets/github-stats.svg" alt="GitHub Stats" width="100%" />
+<img src="assets/github-stats.svg" alt="RhasanStudio highlights: 20+ production apps, 26+ AI models, fixed-price builds from $490, 60-day free maintenance" width="100%" />
 
     </td>
   </tr>
@@ -360,6 +278,50 @@ graph TB
 
 <br/>
 
+## Services
+
+Prices are fixed before work starts, you work directly with the lead architect (no agency middlemen), and every build includes 100% code ownership and a 60-day free maintenance warranty. Full pricing at [rhasan.codernesthq.online/services](https://rhasan.codernesthq.online/services).
+
+- **Software and SaaS engineering:** fixed-price Next.js, TypeScript, FastAPI and PostgreSQL builds from $490. [See services and pricing](https://rhasan.codernesthq.online/services)
+- **AI, RAG and LLM systems:** custom RAG pipelines with pgvector hybrid search, multi-LLM gateways and AI agents. [RAG pipeline development](https://rhasan.codernesthq.online/solutions/rag-pipeline-development) · [AI SaaS development](https://rhasan.codernesthq.online/solutions/ai-saas-development-company)
+- **Rust and high-performance backends:** Rust/Axum APIs and low-latency backend systems. [Rust API development services](https://rhasan.codernesthq.online/solutions/rust-api-development-services)
+- **3D interactive web:** Three.js and React Three Fiber configurators and WebGL experiences. [Three.js 3D web development](https://rhasan.codernesthq.online/solutions/threejs-3d-web-development)
+- **E-commerce image post-production studio:** hand-drawn clipping paths, ghost mannequin and jewelry retouching, Amazon/Shopify background removal from $0.25 per image with a free trial edit. [Studio](https://rhasan.codernesthq.online/studio)
+- **SEO, GEO and AEO growth:** technical SEO, programmatic SEO, schema audits and llms.txt so brands rank on Google, ChatGPT and Perplexity. [Growth services](https://rhasan.codernesthq.online/growth)
+- **Free tools:** WebP image optimizer, AI image generator and architecture playbooks. [Free tools](https://rhasan.codernesthq.online/free-tools)
+
+<br/>
+
+---
+
+<br/>
+
+## Local Services in Chirirbandar Dinajpur 5240
+
+Looking for a web developer in Chirirbandar or website design in Chirirbandar 5240? RhasanStudio is a local IT agency in Chirirbandar, Dinajpur (5240) offering in-person website and software consultation in Chirirbandar Bazar, Ghughuratali and Ranirbandar (website design Ranirbandar), and across the unions of Ambaria, Punotti, Fatejangpur, Isabpur, Nasratpur, Saitara, Abdulpur, Alokdihi, Tentulia and Bhiail. Nearby towns served in person include Parbatipur, Dinajpur Sadar, Khansama and Saidpur, so whether you search for a software company near Dinajpur Sadar, IT services near Saidpur or a web developer near Parbatipur, you can meet in person or remotely.
+
+Practical systems for local sectors, every one starting with a fixed-price quote from [Services](https://rhasan.codernesthq.online/services): schools, colleges and madrasahs (school management software, madrasah result websites, college admission websites in Ranirbandar); rice mills, traders and dealers (rice-mill accounting and inventory software, POS and dealer management software); clinics, pharmacies and diagnostic centres (diagnostic centre software, pharmacy POS, clinic websites); shops, showrooms and Facebook commerce (e-commerce websites, product photo editing); coaching centres and NGOs (coaching centre management software, NGO websites).
+
+Bangla terms locals actually search: চিরিরবন্দর ওয়েব ডেভেলপার, চিরিরবন্দর সফ্টওয়্যার কোম্পানি, রাণীরবন্দর ওয়েবসাইট ডিজাইন, ওয়েবসাইট তৈরি চিরিরবন্দর দিনাজপুর.
+
+📍 [Find RhasanStudio, Chirirbandar, Dinajpur 5240 on Google Maps](https://www.google.com/maps/search/?api=1&query=RhasanStudio+Chirirbandar+Dinajpur+5240) · 📞 [+880 1774-471120](tel:+8801774471120)
+
+<br/>
+
+---
+
+<br/>
+
+## Global Remote Services
+
+Based in Chirirbandar, working worldwide. International startups and agencies hire RhasanStudio as a remote Next.js agency for US and Canada startups, a remote full-stack engineering studio for the UK and Europe (GDPR-ready SaaS development), an offshore AI development partner for North America, a SaaS and AI partner for Dubai, UAE and Saudi Arabia, and a remote web app and AI agency for Australia. Overseas clients get senior execution at a fixed USD price (builds from $490 to $20,000, billed in USD/Stripe) instead of $150/hr agency overhead, direct architect access, and replies within 24 hours. Start with [Next.js development](https://rhasan.codernesthq.online/solutions/nextjs-development-agency), [AI SaaS development](https://rhasan.codernesthq.online/solutions/ai-saas-development-company) or [technical SEO audits](https://rhasan.codernesthq.online/solutions/technical-seo-audit-services), or scope a project at [rhasan.codernesthq.online](https://rhasan.codernesthq.online/).
+
+<br/>
+
+---
+
+<br/>
+
 ## Experience
 
 ### Developer, ClippingBD
@@ -405,21 +367,21 @@ graph TB
       <br/><br/>
       Local LLM proxy for 26 free models with RAG, memory, and a dashboard.
       <br/><br/>
-      [![Live](https://img.shields.io/badge/Live-Site-00FFAA?style=flat-square)](https://ollamomui.vercel.app/)
+      [![Case Study](https://img.shields.io/badge/Case-Study-00FFAA?style=flat-square)](https://rhasan.codernesthq.online/work)
     </td>
     <td align="center" width="33%">
       <img src="https://img.shields.io/badge/Portfolio-Full%20Stack-00FFAA?style=for-the-badge" width="100%" />
       <br/><br/>
       Next.js, React, TypeScript, PostgreSQL, Prisma, Vercel developer portfolio.
       <br/><br/>
-      [![Live](https://img.shields.io/badge/Live-Site-00FFAA?style=flat-square)](https://rhasan-dev-bd-com.vercel.app/)
+      [![Case Study](https://img.shields.io/badge/Case-Study-00FFAA?style=flat-square)](https://rhasan.codernesthq.online/)
     </td>
     <td align="center" width="33%">
       <img src="https://img.shields.io/badge/GradBridge-AI%20Agent%20Workspace-00FFAA?style=for-the-badge" width="100%" />
       <br/><br/>
       Multi-user AI agent workspace with RAG chat and diff-approved file editing.
       <br/><br/>
-      [![Live](https://img.shields.io/badge/Live-Site-00FFAA?style=flat-square)](https://grad-bridge-beta.vercel.app/)
+      [![Case Study](https://img.shields.io/badge/Case-Study-00FFAA?style=flat-square)](https://rhasan.codernesthq.online/work)
     </td>
   </tr>
 </table>
@@ -505,7 +467,7 @@ graph TB
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=google-chrome&logoColor=white&style=for-the-badge)](https://rhasan-dev-bd-com.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=google-chrome&logoColor=white&style=for-the-badge)](https://rhasan.codernesthq.online/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/rakibul-hasan-khan-uiu/)
 [![X (Twitter)](https://img.shields.io/badge/X-000000?logo=x&logoColor=white&style=for-the-badge)](https://twitter.com/Rakibulhas35269)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:rbkhan00009@gmail.com)

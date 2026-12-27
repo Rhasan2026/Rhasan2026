@@ -17,9 +17,11 @@ class TestProfileFooter(unittest.TestCase):
             "Rakibul Hasan",
             "Rhasan@dev",
             "Clean code, relentless optimization, robust DevOps, flawless systems.",
+            "Chirirbandar, Dinajpur 5240",
         ]:
             self.assertIn(required, text, required)
         self.assertNotIn("—", text)
+        self.assertNotIn("Dhaka BD", text)
         self.assertNotIn('"', text)
 
 

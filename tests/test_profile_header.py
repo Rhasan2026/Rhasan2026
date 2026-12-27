@@ -13,9 +13,11 @@ class TestProfileHeader(unittest.TestCase):
 
         self.assertEqual(root.attrib["width"], "900")
         self.assertEqual(root.attrib["height"], "320")
-        for required in ["Rakibul Hasan", "Rhasan@dev", "2027", "OPEN TO WORK"]:
+        for required in ["Rakibul Hasan", "Rhasan@dev", "2027", "OPEN TO WORK",
+                         "Chirirbandar, Dinajpur 5240"]:
             self.assertIn(required, text, required)
         self.assertNotIn("—", text)
+        self.assertNotIn("Dhaka BD", text)
 
 
 if __name__ == "__main__":

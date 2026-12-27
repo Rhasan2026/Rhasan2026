@@ -40,7 +40,7 @@
 
   <!-- Social echoes -->
   <text x="450" y="106" font-family="monospace" font-size="10" fill="#8b949e" text-anchor="middle" opacity="0">
-    💻 GitHub . 💼 LinkedIn . 🐦 X . ✉️ rbkhan00009@gmail.com . 📍 Dhaka BD
+    💻 GitHub . 💼 LinkedIn . 🐦 X . ✉️ rbkhan00009@gmail.com . 📍 Chirirbandar, Dinajpur 5240
     <animate attributeName="opacity" values="0;1" dur="0.8s" fill="freeze" begin="0.8s"/>
   </text>
 </svg>

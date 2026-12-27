@@ -61,7 +61,7 @@
     <text x="52" y="200" fill="#E2E8F0" opacity="0">
       <tspan fill="#FFFFFF">● </tspan>
       <tspan fill="#00FFAA" font-weight="bold">OPEN TO WORK</tspan>
-      <tspan fill="#FFFFFF"> . Remote Full-Stack &amp; AI/LLM Roles . Dhaka BD</tspan>
+      <tspan fill="#FFFFFF"> . Remote Full-Stack &amp; AI/LLM Roles . Chirirbandar, Dinajpur 5240</tspan>
       <tspan fill="#FFFFFF" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.4s" fill="freeze" begin="2.1s"/></tspan>
       <animate attributeName="opacity" values="0;1" dur="0.4s" fill="freeze" begin="1.9s"/>
     </text>

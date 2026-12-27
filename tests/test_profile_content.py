@@ -11,10 +11,24 @@ class TestProfileContent(unittest.TestCase):
             "Apr, 2023 - Mar, 2024", "13 Oct, 2025 - 30 Mar, 2026",
             "Apr, 2023 - Present", "CODERSOFT", "ClippingBD",
             "United International University", "OllamoMUI",
-            "https://rhasan-dev-bd-com.vercel.app/",
-            "https://ollamomui.vercel.app/",
-            "https://grad-bridge-beta.vercel.app/",
+            "https://rhasan.codernesthq.online/",
+            "https://rhasan.codernesthq.online/work",
+            "https://rhasan.codernesthq.online/services",
+            "https://rhasan.codernesthq.online/studio",
+            "https://rhasan.codernesthq.online/growth",
+            "https://rhasan.codernesthq.online/free-tools",
             "https://github.com/Rhasan2026",
+            "[Home](#hi-im-rakibul-hasan-rhasandev)",
+            "[Services](#services)",
+            "Local Services in Chirirbandar Dinajpur 5240",
+            "web developer in Chirirbandar",
+            "software company in Chirirbandar",
+            "Ranirbandar", "Parbatipur", "Dinajpur Sadar", "Khansama", "Saidpur",
+            "5240",
+            "চিরিরবন্দর ওয়েব ডেভেলপার",
+            "Global Remote Services",
+            "$490", "$0.25", "60-day free maintenance warranty",
+            "maps/search/?api=1",
             "<!-- STATS:START -->", "<!-- STATS:END -->",
         ]:
             self.assertIn(required, text, required)
@@ -24,6 +38,10 @@ class TestProfileContent(unittest.TestCase):
             "MD Helal Sarkar", "Mrs. Ruckshana Pervin", "14 Nov, 2000", "A+",
             "facebook.com", "@bscse.uiu.ac.bd", "JQWH+7F2",
             "full-time or contract", "rbkhan007",
+            "rhasan-dev-bd-com.vercel.app", "ollamomui.vercel.app",
+            "grad-bridge-beta.vercel.app",
+            "<script", "application/ld+json", "<meta ",
+            "160+", "Day Streak", "Dhaka BD",
         ]:
             self.assertNotIn(forbidden, text, forbidden)
 
