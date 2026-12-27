@@ -66,8 +66,12 @@ Prices are fixed before work starts, you work directly with the lead architect (
 - **Free tools:** WebP image optimizer, AI image generator and architecture playbooks. [Free tools](https://rhasan.codernesthq.online/free-tools)
 
 <details>
-<summary><b>How engagements work</b></summary>
+<summary><b>Fixed-price tiers and how engagements work</b></summary>
 
+- **Starter Launchpad ($490):** High-converting Next.js website or Three.js landing page, domain, SSL, Vercel/Cloudflare deployment and full technical SEO/GEO/AEO.
+- **Growth Full-Stack Web App ($1,490):** Next.js 16, Prisma ORM, Supabase PostgreSQL, RBAC authentication and payment gateways.
+- **AI, RAG and Lead-Gen SaaS ($2,490):** Multi-tenant architecture, pgvector RAG pipeline with citation grounding and multi-LLM gateway.
+- **Enterprise Rust Ecosystem ($4,900+):** High-concurrency Rust (Axum) and FastAPI microservices, Docker orchestration and Cloudflare Edge.
 - Fixed-price proposal within 24 hours, scoped from the public tiers at [Services](https://rhasan.codernesthq.online/services) (builds from $490 to $20,000).
 - Billed in USD via Stripe for overseas clients; local clients can pay in BDT.
 - You work directly with the lead architect for the whole build. No account managers, no hand-offs.
