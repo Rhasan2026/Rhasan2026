@@ -25,6 +25,7 @@ class TestProfileContent(unittest.TestCase):
             "software company in Chirirbandar",
             "Ranirbandar", "Parbatipur", "Dinajpur Sadar", "Khansama", "Saidpur",
             "5240",
+            "| Rust |",
             "চিরিরবন্দর ওয়েব ডেভেলপার",
             "Global Remote Services",
             "$490", "$0.25", "60-day free maintenance warranty",

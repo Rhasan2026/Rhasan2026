@@ -122,6 +122,7 @@ The core toolchain in one compact table.
 | TypeScript | Type-safe frontend and backend code |
 | Node.js | JavaScript runtime for services and tooling |
 | FastAPI | Python API layer |
+| Rust | High-performance backend services (Axum) |
 | Supabase | Database and auth backend |
 | Prisma | Type-safe database access |
 | PostgreSQL | Relational database |
