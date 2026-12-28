@@ -43,6 +43,10 @@ class TestRankingContent(unittest.TestCase):
         for ref in sorted(set(re.findall(r"assets/[A-Za-z0-9._-]+", self.text))):
             self.assertTrue(Path(ref).exists(), ref)
 
+    def test_architecture_uses_mermaid(self):
+        self.assertIn("```mermaid", self.text)
+        self.assertIn("flowchart", self.text)
+
     def test_stats_svg_has_no_false_github_metrics(self):
         stats = Path("assets/github-stats.svg").read_text(encoding="utf-8")
         for forbidden in ["160+", "Day Streak", "Repositories"]:

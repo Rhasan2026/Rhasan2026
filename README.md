@@ -106,9 +106,15 @@ Start with [Next.js development](https://rhasan.codernesthq.online/solutions/nex
 
 ## Architecture
 
-<div align="center">
-  <img src="assets/architecture.svg" width="100%" alt="System architecture: Client Browser to Vercel Edge to Next.js UI to FastAPI and Rust Core to PostgreSQL with pgvector to LLM Gateway with RAG" />
-</div>
+```mermaid
+flowchart LR
+    Browser["Client Browser<br/>HTTPS requests"] --> Edge["Vercel Edge<br/>CDN and routing"]
+    Edge --> UI["Next.js UI<br/>React interface"]
+    UI --> Core["FastAPI · Rust Core<br/>APIs and Server Actions"]
+    UI --> DB["PostgreSQL + pgvector<br/>Data and vector search"]
+    Core --> DB
+    DB --> LLM["LLM Gateway · RAG<br/>26 models and memory"]
+```
 
 ---
 

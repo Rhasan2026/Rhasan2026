@@ -8,7 +8,6 @@ This file maps every tracked file to its purpose and shows how the pieces connec
 |---|---|---|---|
 | `README.md` | GitHub profile entry | Hero, status badges, sections, stats block, accordions; the only surface GitHub renders on the profile | rendered on the GitHub profile |
 | `assets/header-steampunk-2027.svg` | Static SVG | Cyber-Steampunk 2027 hero (obsidian/copper palette, Nixie glow filter) | `README.md` hero |
-| `assets/architecture.svg` | Static SVG | Horizontal 2-tier system architecture (client, edge, UI, core, database, LLM gateway) | `README.md` Architecture |
 | `assets/footer.svg` | Static SVG | Footer identity strip (name, tagline, contact line) | `README.md` footer |
 | `assets/github-stats.svg` | Static SVG | Self-reported service stats (20+ apps, 26+ models, +$490, 60-day free maintenance) | `README.md` hi section, `tests/test_ranking_content.py` |
 | `assets/top-languages.svg` | Static SVG | Core stack share bars (TypeScript, Python, JavaScript, HTML/CSS, Other) | `README.md` stats block, `scripts/update-readme-stats.mjs` |
@@ -27,7 +26,8 @@ This file maps every tracked file to its purpose and shows how the pieces connec
 
 ## Edges
 
-- `README.md` references: `assets/header-steampunk-2027.svg`, `assets/github-stats.svg`, `assets/top-languages.svg`, `assets/architecture.svg`, `assets/footer.svg`, `assets/snake.svg`, `assets/snake-dark.svg`
+- `README.md` references: `assets/header-steampunk-2027.svg`, `assets/github-stats.svg`, `assets/top-languages.svg`, `assets/footer.svg`, `assets/snake.svg`, `assets/snake-dark.svg`
+- The Architecture section in `README.md` is a Mermaid flowchart (Client Browser to Vercel Edge to Next.js UI to FastAPI/Rust Core and PostgreSQL + pgvector to LLM Gateway with RAG)
 - `scripts/update-readme-stats.mjs` rewrites the stats block inside `README.md`
 - `.github/workflows/update-readme.yml` runs `scripts/update-readme-stats.mjs`
 - `.github/workflows/snake.yml` rewrites `assets/snake.svg` and `assets/snake-dark.svg` with theme query parameters
